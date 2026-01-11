@@ -1,0 +1,196 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "applications": "Applications",
+    "tech": "Tech Resources",
+    "quality": "Quality & Reliability",
+    "development": "Development",
+    "about": "About Us",
+    "contact": "Contact",
+    "flash": "Flash",
+    "mcu": "MCU",
+    "dram": "Niche DRAM",
+    "sensor": "Sensor",
+    "simulation": "Analog",
+    "automotive": "Automotive",
+    "industrial": "Industrial",
+    "consumer": "Consumer",
+    "pc": "PC & Peripherals",
+    "network": "Networking",
+    "mobile": "Mobile"
+  },
+  "hero": {
+    "badge": "ASIC Turnkey",
+    "title": "Chenxinwei | ASIC Design & Delivery Expert",
+    "subtitle": "Specialized ASIC Design · One-stop Turnkey Chip Solutions",
+    "description": "End-to-end services from spec to chip delivery, helping customers land products fast and at scale",
+    "cta": "Explore Products",
+    "learnMore": "Learn More"
+  },
+  "home": {
+    "achievements": {
+      "title1": "World's #1",
+      "subtitle1": "Fabless Flash Supplier",
+      "desc1": "Ranked second globally in SPI NOR Flash, with cumulative shipments exceeding 27 billion units",
+      "title2": "China's #1",
+      "subtitle2": "Arm® General Purpose MCU Supplier",
+      "desc2": "Offering over 63 series, 700+ models, with cumulative shipments exceeding 2 billion units",
+      "title3": "Fingerprint Chip Industry Leader",
+      "desc3": "Deep cultivation of sensors, signal chains, algorithms and solutions, making important contributions to the entire ecosystem"
+    },
+    "vision": {
+      "title": "Building 'Sense-Store-Compute-Control-Connect' Integrated Chip Ecosystem",
+      "subtitle": "Embracing the Smart IoT 'Chip' Era",
+      "description": "The company's core product lines are memory (Flash, niche DRAM), 32-bit general-purpose MCU, intelligent human-machine interaction sensors, analog products and overall solutions. The company's products are known for 'high performance, low power consumption', and its technical strength is widely recognized by the industry."
+    },
+    "milestones": {
+      "founded": {
+        "year": "2005",
+        "label": "Founded"
+      },
+      "ipo": {
+        "year": "2016",
+        "label": "Listed"
+      },
+      "patents": {
+        "number": "1074",
+        "label": "Patents"
+      },
+      "customers": {
+        "number": "20000+",
+        "label": "Customers"
+      }
+    },
+    "values": {
+      "mission": "Mission Must",
+      "integrity": "Integrity",
+      "courage": "Courage"
+    },
+    "quality": {
+      "title": "Quality & Reliability",
+      "description": "The company has strict standards and requirements in quality management, has passed ISO26262:2018 automotive functional safety highest level ASIL D system certification, and has obtained ISO 9001, ISO 14001, ISO 45001 and other system certifications and international certifications, while actively promoting industrial integration, expanding strategic layout, and reaching strategic partnerships with multiple leading global wafer fabs and packaging and testing factories, jointly promoting technological innovation in the semiconductor field through strengthening supply chain management."
+    }
+  },
+  "products": {
+    "flash": {
+      "title": "Flash",
+      "spiNor": "SPI NOR Flash",
+      "serialNor": "Serial NOR Flash",
+      "octalNor": "Octal NOR Flash",
+      "wideRange": "Wide Range Vcc Flash",
+      "lowVoltage": "1.2V & 1.2V VIO Serial NOR Flash",
+      "automotive": "Automotive Flash",
+      "automotiveSpi": "Automotive SPI NOR Flash",
+      "automotiveNand": "Automotive SPI NAND Flash",
+      "packaging": "Flash Package Types",
+      "wlcsp": "WLCSP",
+      "kgd": "KGD",
+      "spiNand": "SPI NAND Flash",
+      "parallelNand": "Parallel NAND Flash"
+    },
+    "mcu": {
+      "title": "32-bit MCU",
+      "gd32": "GD32 MCU Series",
+      "cortexM": "Based on ARM Cortex-M",
+      "features": "High Performance, Low Power, Rich Peripherals"
+    },
+    "dram": {
+      "title": "Niche DRAM",
+      "description": "High-performance DRAM for specific applications"
+    },
+    "sensor": {
+      "title": "Sensor",
+      "fingerprint": "Fingerprint Sensor",
+      "touch": "Touch Sensor",
+      "description": "Intelligent Human-Machine Interaction Sensor Solutions"
+    }
+  },
+  "applications": {
+    "automotive": {
+      "title": "Automotive",
+      "description": "With the rapid development of automotive electronics technology, automotive chips have become key elements for vehicle intelligence and efficient performance. The position in the automotive industry is increasingly important. GigaDevice pays close attention to the market demand for automotive chips, provides stable and reliable products and technical solutions, ensures continuous and stable supply, and integrates the quality management concept of zero defects into all aspects of the product life cycle.",
+      "highlights": [
+        "Obtained ISO 26262: 2018 automotive functional safety highest level ASIL D process certification",
+        "Memory has achieved comprehensive automotive-grade product coverage from SPI NOR FLASH to SPI NAND FLASH",
+        "Global cumulative shipments exceed 200 million units",
+        "GD32A series products provide universal support for mainstream automotive electrification application requirements"
+      ],
+      "certifications": [
+        "AEC-Q100",
+        "ISO 26262",
+        "TISAX AL3",
+        "ISO/SAE 21434",
+        "Long-term Supply (PLP)",
+        "High Reliability",
+        "Extended Temperature"
+      ]
+    },
+    "industrial": {
+      "title": "Industrial",
+      "description": "Industrial Intelligence Solutions"
+    },
+    "consumer": {
+      "title": "Consumer Electronics",
+      "description": "Consumer Electronics Chip Solutions"
+    }
+  },
+  "about": {
+    "company": {
+      "title": "About Us",
+      "description": "GigaDevice Semiconductor (Beijing) Inc. (Stock code: 603986) is a world-leading Fabless chip supplier. The company was founded in April 2005 and is headquartered in Beijing, China. It has branches and offices in Shanghai, Shenzhen, Hefei, Xi'an, Chengdu, Suzhou, Hong Kong and Hsinchu in China, as well as Singapore, the United States, South Korea, Japan, the United Kingdom, Germany and other countries and regions. Its marketing network covers the world, providing customers with high-quality and convenient local support services."
+    },
+    "history": "Our Story",
+    "team": "Team",
+    "news": "News & Events",
+    "partners": "Partners",
+    "careers": "Careers",
+    "investors": "Investors",
+    "contact": "Contact",
+    "globalSales": "Global Sales Network"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "We're here to help",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "message": "Message",
+    "submit": "Submit",
+    "address": "Address",
+    "headquarters": "Headquarters",
+    "sales": "Sales",
+    "support": "Support",
+    "careers": "Careers"
+  },
+  "footer": {
+    "sitemap": "Sitemap",
+    "privacy": "Privacy Policy",
+    "recruitment": "Careers",
+    "contactUs": "Contact Us",
+    "products": "Products",
+    "applications": "Applications",
+    "tech": "Tech Resources",
+    "quality": "Quality",
+    "development": "Development",
+    "about": "About",
+    "downloadCenter": "Download Center",
+    "copyright": "All Rights Reserved, Copyright © GigaDevice 2005-2025"
+  },
+  "common": {
+    "learnMore": "Learn More",
+    "viewAll": "View All",
+    "readMore": "Read More",
+    "download": "Download",
+    "search": "Search",
+    "inputProductNumber": "Enter product number",
+    "searchButton": "Search",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  }
+}

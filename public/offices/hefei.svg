@@ -1,0 +1,26 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <defs>
+    <linearGradient id="bg-hf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#fcd34d" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" fill="url(#bg-hf)"/>
+  <circle cx="260" cy="180" r="120" fill="#38bdf8" opacity="0.10"/>
+  <circle cx="820" cy="200" r="160" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="940" cy="120" r="90" fill="url(#sun)" opacity="0.85"/>
+  <rect x="200" y="240" width="110" height="230" rx="12" fill="#0f172a" stroke="#60a5fa" stroke-width="4" opacity="0.9"/>
+  <rect x="340" y="190" width="90" height="280" rx="12" fill="#0b1224" stroke="#93c5fd" stroke-width="4" opacity="0.95"/>
+  <rect x="470" y="230" width="110" height="240" rx="14" fill="#0f172a" stroke="#38bdf8" stroke-width="4" opacity="0.9"/>
+  <rect x="620" y="210" width="90" height="260" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="4" opacity="0.9"/>
+  <rect x="740" y="240" width="100" height="230" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="4" opacity="0.9"/>
+  <rect x="870" y="260" width="80" height="210" rx="12" fill="#111827" stroke="#60a5fa" stroke-width="4" opacity="0.9"/>
+  <path d="M260 430 C340 380 480 380 560 430" stroke="#38bdf8" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+  <path d="M520 420 C600 370 760 370 840 420" stroke="#60a5fa" stroke-width="6" stroke-linecap="round" opacity="0.45"/>
+  <rect x="0" y="500" width="1200" height="100" fill="#0f172a" opacity="0.35"/>
+  <text x="60" y="550" fill="#e2e8f0" font-family="'Segoe UI', Arial" font-size="28" font-weight="700">合肥 · 研发中心 · 城市活力示意</text>
+</svg>

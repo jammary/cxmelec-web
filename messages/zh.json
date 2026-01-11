@@ -1,0 +1,201 @@
+{
+  "nav": {
+    "home": "首页",
+    "products": "产品中心",
+    "applications": "应用领域",
+    "tech": "技术资源",
+    "quality": "质量与可靠性",
+    "development": "可持续发展",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "flash": "闪存 (Flash)",
+    "mcu": "32位微控制器(MCU)",
+    "dram": "利基型DRAM",
+    "sensor": "传感器",
+    "simulation": "模拟产品",
+    "automotive": "汽车",
+    "industrial": "工业",
+    "consumer": "消费电子",
+    "pc": "PC及周边",
+    "network": "网络通信",
+    "mobile": "移动设备"
+  },
+  "hero": {
+    "badge": "ASIC Turnkey",
+    "title": "晨芯微｜ASIC芯片设计与交付专家",
+    "subtitle": "专注 ASIC 设计 · 一站式 Turnkey 芯片解决方案",
+    "description": "覆盖规格定义到芯片交付的全流程服务，助力客户高效落地并稳定量产",
+    "cta": "探索产品",
+    "learnMore": "了解更多"
+  },
+  "home": {
+    "achievements": {
+      "title1": "全球排名第一的",
+      "subtitle1": "无晶圆厂Flash供应商",
+      "desc1": "在SPI NOR Flash领域，市场占有率全球第二，累计出货量超270亿颗",
+      "title2": "中国品牌排名第一的",
+      "subtitle2": "Arm®通用型MCU供应商",
+      "desc2": "提供超过63个系列、700+款型号选择，累计出货量超20亿颗",
+      "title3": "指纹芯片行业领先",
+      "desc3": "深耕传感器、信号链、算法及解决方案，做全生态的重要贡献者"
+    },
+    "vision": {
+      "title": "打造\"感存算控连\"一体化芯生态",
+      "subtitle": "拥抱智能互联\"芯\"时代",
+      "description": "公司的核心产品线为存储器（Flash、利基型DRAM）、32位通用型MCU、智能人机交互传感器、模拟产品及整体解决方案。公司产品以\"高性能、低功耗\"著称，技术实力备受行业认可。"
+    },
+    "milestones": {
+      "founded": {
+        "year": "2025年",
+        "label": "成立"
+      },
+      "ipo": {
+        "year": "2016年",
+        "label": "上市"
+      },
+      "patents": {
+        "number": "1074项",
+        "label": "专利授权"
+      },
+      "customers": {
+        "number": "20000+",
+        "label": "服务客户"
+      }
+    },
+    "values": {
+      "mission": "使命必达",
+      "integrity": "正直诚信",
+      "courage": "勇于担当"
+    },
+    "quality": {
+      "title": "质量与可靠性",
+      "description": "公司在质量管理方面有严格的标准与要求，已通过ISO26262:2018汽车功能安全最高等级ASIL D体系认证，并已获得ISO 9001、ISO 14001、ISO 45001等体系认证和国际认证，同时积极推进产业整合，拓展战略布局，并与全球多家领先晶圆厂、封装测试厂达成战略合作伙伴关系，通过加强供应链管理，共同推进半导体领域的技术创新。"
+    }
+  },
+  "products": {
+    "flash": {
+     
+    },
+    "mcu": {
+      "title": "32位微控制器(MCU)",
+      "gd32": "GD32 MCU系列",
+      "cortexM": "基于ARM Cortex-M内核",
+      "features": "高性能、低功耗、丰富外设"
+    },
+    "dram": {
+      "title": "利基型DRAM",
+      "description": "专用于特定应用场景的高性能DRAM产品"
+    },
+    "sensor": {
+      "title": "传感器",
+      "fingerprint": "指纹传感器",
+      "touch": "触控传感器",
+      "description": "智能人机交互传感器解决方案"
+    }
+  },
+  "applications": {
+    "automotive": {
+      "title": "汽车",
+      "description": "随着汽车电子技术的飞速发展，汽车芯片已成为车辆智能化和高效性能的关键要素。在汽车行业中的地位愈发重要。晨芯科技紧密关注汽车芯片的市场需求，提供稳定可靠的产品和技术解决方案，保障持续稳定的供应，并将零缺陷的质量管理理念融入到产品生命周期的各个环节。",
+      "highlights": [
+        "已获得了ISO 26262: 2018汽车功能安全最高等级ASIL D流程认证书",
+        "存储器已实现从SPI NOR FLASH到SPI NAND FLASH的全面车规级产品覆盖",
+        "全球累计出货量突破2亿颗",
+        "GD32A系列产品为汽车电气化的主流型应用需求提供普遍性支持"
+      ],
+      "certifications": [
+        "AEC-Q100",
+        "ISO 26262",
+        "TISAX AL3",
+        "ISO/SAE 21434",
+        "支持长期供货 (PLP)",
+        "高可靠性",
+        "严苛环境温度"
+      ]
+    },
+    "industrial": {
+      "title": "工业",
+      "description": "工业智能化解决方案"
+    },
+    "consumer": {
+      "title": "消费电子",
+      "description": "消费电子产品芯片方案"
+    }
+  },
+  "about": {
+    "company": {
+      "title": "公司简介",
+      "description": "晨芯科技有限公司成立于2025年，其IC版图设计部门前身是1996年成立的美国长岛科技青岛工程中心。截至2026年，本着\"专业、精制、高效\"的原则，团队累计共交付客户超过2800余颗IC的版图设计，与诸多合作伙伴保持着十余年的合作关系，赢得了非常高的认可和赞誉。"
+    },
+    "history": "我们的故事",
+    "team": "团队介绍",
+    "news": "新闻与活动",
+    "partners": "合作伙伴",
+    "careers": "加入我们",
+    "investors": "投资者关系",
+    "contact": "联系我们",
+    "globalSales": "全球销售网络"
+  },
+  "contact": {
+    "title": "联系我们",
+    "subtitle": "我们随时为您提供帮助",
+    "name": "姓名",
+    "email": "邮箱",
+    "phone": "电话",
+    "company": "公司",
+    "message": "留言",
+    "submit": "提交",
+    "address": "地址",
+    "headquarters": "总部",
+    "sales": "销售咨询",
+    "support": "技术支持",
+    "careers": "招聘纳士"
+  },
+  "footer": {
+    "companyName": "晨芯科技",
+    "description": "专业IC版图设计服务商",
+    "address": "中国青岛市",
+    "rights": "版权所有",
+    "terms": "服务条款",
+    "sitemap": "网站地图",
+    "privacy": "隐私与保护政策",
+    "recruitment": "招贤纳士",
+    "contactUs": "联系我们",
+    "products": "产品中心",
+    "technology": "技术资源",
+    "rd": "研发中心",
+    "innovation": "技术创新",
+    "quality": "质量与可靠性",
+    "patents": "专利技术",
+    "company": "公司简介",
+    "culture": "企业文化",
+    "news": "新闻动态",
+    "careers": "加入我们",
+    "support": "客户支持",
+    "downloads": "资料下载",
+    "documentation": "技术文档",
+    "contact": "联系我们",
+    "faq": "常见问题",
+    "applications": "应用领域",
+    "tech": "技术资源",
+    "development": "可持续发展",
+    "about": "关于我们",
+    "downloadCenter": "热门资料下载",
+    "copyright": "All Rights Reserved, Copyright © ChenXin Technology 2002-2025"
+  },
+  "common": {
+    "learnMore": "了解更多",
+    "viewAll": "查看全部",
+    "readMore": "阅读更多",
+    "download": "下载",
+    "search": "搜索",
+    "inputProductNumber": "请输入产品型号",
+    "searchButton": "搜索",
+    "close": "关闭",
+    "previous": "上一个",
+    "next": "下一个",
+    "loading": "加载中...",
+    "error": "出错了",
+    "success": "成功"
+  }
+}
