@@ -314,7 +314,7 @@ export default function HomePage() {
               className="group relative rounded-[2.5rem] overflow-hidden bg-[#4a5a6a] aspect-video cursor-pointer"
             >
               <img 
-                src="https://images.unsplash.com/photo-1541199249251-f713e6145474?w=1200&h=800&fit=crop" 
+                src="/images/qianduan.jpg" 
                 alt="Sleep and Rest"
                 className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-70 transition-opacity"
               />
@@ -345,7 +345,7 @@ export default function HomePage() {
               className="group relative rounded-[2.5rem] overflow-hidden bg-[#8a7a6a] aspect-video cursor-pointer"
             >
               <img 
-                src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&h=800&fit=crop" 
+                src="/images/houduan.jpg" 
                 alt="Wellness and Longevity"
                 className="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-70 transition-opacity"
               />

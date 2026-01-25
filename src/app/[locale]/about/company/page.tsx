@@ -37,7 +37,7 @@ export default function AboutCompanyPage() {
               </p>
 
               <p className="text-lg text-[#5a5856] mb-8 leading-relaxed">
-                覆盖10nm至110nm+工艺节点，具备从设计验证到流片量产的完整服务体系
+                覆盖5nm至500nm+工艺节点，具备从设计验证到流片量产的完整服务体系
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
@@ -156,7 +156,7 @@ export default function AboutCompanyPage() {
                   工艺节点与晶圆厂经验
                 </h3>
                 <p className="text-lg text-[#5a5856] leading-relaxed mb-4">
-                  覆盖10nm、14nm、16nm、20nm、28nm、40nm、65nm、90nm及110nm以上工艺节点，具备实战项目经验
+                  覆盖5nm、10nm、14nm、16nm、20nm、28nm、40nm、65nm、90nm及110nm以上工艺节点，具备实战项目经验
                 </p>
                 <ul className="space-y-2">
                   <li className="flex items-start gap-3 text-[#5a5856]">
@@ -256,7 +256,7 @@ export default function AboutCompanyPage() {
               className="relative rounded-3xl overflow-hidden shadow-2xl group"
             >
               <img 
-                src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=1200&h=800&fit=crop" 
+                src="/images/xinpiansheji.png" 
                 alt="Chip Technology"
                 className="w-full h-[450px] object-cover transition-transform duration-700 group-hover:scale-105"
               />
