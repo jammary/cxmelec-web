@@ -13,10 +13,10 @@ const inter = Inter({
 export const metadata: Metadata = {
   metadataBase: new URL('https://cxmelec.com'),
   title: {
-    default: '晨芯微 - 专业ASIC芯片设计与交付服务',
+    default: '晨芯微电子科技有限公司',
     template: '%s | 晨芯微',
   },
-  description: '晨芯微科技提供专业的ASIC芯片设计与交付服务，覆盖规格定义到芯片交付的全流程服务，支持10+晶圆厂流程，90+专业工程师团队，2800+ IC交付数量。',
+  description: '晨芯微电子科技有限公司提供专业的ASIC芯片设计与交付服务，覆盖规格定义到芯片交付的全流程服务，支持10+晶圆厂流程，90+专业工程师团队，2800+ IC交付数量。',
   keywords: ['ASIC设计', 'IC版图设计', '芯片设计', 'RTL设计', '物理实现', '数字前端', '数字后端', 'DFT', '模拟设计', '混合信号', 'Turnkey', '晨芯微', 'NovaCore'],
   authors: [{ name: 'cxmelec' }],
   creator: '晨芯微',
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     locale: 'zh_CN',
     url: 'https://cxmelec.com',
     siteName: '晨芯微',
-    title: '晨芯微 - 专业ASIC芯片设计与交付服务',
-    description: '晨芯微科技提供专业的ASIC芯片设计与交付服务，覆盖规格定义到芯片交付的全流程服务',
+    title: '晨芯微电子科技有限公司',
+    description: '晨芯微电子科技有限公司提供专业的ASIC芯片设计与交付服务，覆盖规格定义到芯片交付的全流程服务',
     images: [
       {
         url: '/og-image.jpg',

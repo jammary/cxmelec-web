@@ -29,11 +29,11 @@ export function Footer() {
     {
       title: '支持',
       links: [
-        { label: '技术支持', href: '/tech' },
-        { label: '质量保证', href: '/quality' },
+        { label: 'ASIC设计', href: '/asic' },
+        // { label: '质量保证', href: '/quality' },
         { label: '应用领域', href: '/applications' },
         { label: 'IC版图设计', href: '/chips' },
-        { label: '可持续发展', href: '/development' }
+        // { label: '可持续发展', href: '/development' }
       ]
     },
     {
@@ -53,7 +53,7 @@ export function Footer() {
         { label: 'DRAM芯片', href: '/products/dram' },
         { label: 'MCU芯片', href: '/products/mcu' },
         { label: 'Sensor芯片', href: '/products/sensor' },
-        { label: '技术支持', href: '/tech' },
+        { label: '技术支持', href: '/asic' },
         { label: '联系我们', href: '/contact' }
       ]
     }
@@ -64,13 +64,13 @@ export function Footer() {
       <div className="container-giga py-20">
         {/* 顶部订阅区域 */}
         <div className="mb-16">
-          <h2 className="text-4xl md:text-5xl font-serif text-[#b8b8b8] mb-6 leading-tight">
+          {/* <h2 className="text-4xl md:text-5xl font-serif text-[#b8b8b8] mb-6 leading-tight">
             Receive articles,<br />
             tips, and offers<br />
             from NovaCore
-          </h2>
+          </h2> */}
           <div className="max-w-md">
-            <div className="flex items-center gap-0 bg-[#707070] rounded-full overflow-hidden p-1">
+            {/* <div className="flex items-center gap-0 bg-[#707070] rounded-full overflow-hidden p-1">
               <input
                 type="email"
                 placeholder="Email address"
@@ -82,7 +82,7 @@ export function Footer() {
               >
                 <ArrowRight className="w-5 h-5 text-white" strokeWidth={2} />
               </button>
-            </div>
+            </div> */}
           </div>
         </div>
 
@@ -115,16 +115,25 @@ export function Footer() {
 
         {/* 底部信息 */}
         <div className="pt-8 border-t border-gray-600">
-          <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6">
-            <div className="text-gray-500 text-sm leading-relaxed max-w-2xl">
+          {/* <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-2"> */}
+            {/* <div className="text-gray-500 text-sm leading-relaxed max-w-2xl">
               We care about protecting your data. <br />
               Read more in our{' '}
               <Link href={`/${locale}/privacy`} className="text-gray-400 hover:text-white underline transition-colors">
                 Privacy Policy
               </Link>
               .
-            </div>
-            <div className="flex flex-wrap gap-6 text-gray-500 text-sm">
+            </div> */}
+            <div className="flex flex-wrap justify-center items-center ">
+            <div className="flex flex-wrap  gap-5 text-gray-500 text-sm">
+            <div className="flex flex-wrap  gap-1 text-gray-500 text-sm">
+            <img src="/images/beian.png" width="20" height="20"></img>
+            <a href="https://beian.mps.gov.cn/#/query/webSearch?code=34010202602140"  rel="noreferrer" target="_blank">皖公网安备34010202602140号</a>
+             </div>
+            <a href="https://beian.miit.gov.cn/" target="_blank">皖ICP备2026002109号-1</a>
+           </div>
+           </div>
+            {/* <div className="flex flex-wrap gap-6 text-gray-500 text-sm">
               <Link href={`/${locale}/terms`} className="hover:text-white transition-colors">
                 Terms of Service
               </Link>
@@ -135,9 +144,9 @@ export function Footer() {
                 Accessibility
               </Link>
               <span>© 2024 NovaCore Health Oy</span>
-            </div>
+            </div> */}
           </div>
-        </div>
+        {/* </div> */}
       </div>
     </footer>
   );

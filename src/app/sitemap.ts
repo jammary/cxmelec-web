@@ -14,7 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/zh/products/sensor',
     '/zh/chips',
     '/zh/applications',
-    '/zh/tech',
+    '/zh/asic',
     '/zh/quality',
     '/zh/development',
     '/zh/about',

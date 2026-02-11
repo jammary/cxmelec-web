@@ -36,7 +36,7 @@ export default function HomePage() {
               transition={{ duration: 0.8 }}
             >
               {/* Frosted glass badge */}
-              <motion.div
+              {/* <motion.div
                 initial={{ opacity: 0, scale: 0.95 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: 0.2 }}
@@ -44,7 +44,7 @@ export default function HomePage() {
               >
                 <Sparkles className="w-3.5 h-3.5" strokeWidth={2} />
                 <span>{t('hero.badge') || 'ASIC Turnkey'}</span>
-              </motion.div>
+              </motion.div> */}
 
               {/* Headline with mixed fonts */}
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-light mb-8 leading-[1.1] text-[#2c2824]">
@@ -422,7 +422,7 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-b from-[#dcd8d4] to-[#d7d3cf]" />
         
         <div className="container-giga relative z-10">
-          <motion.div
+          {/* <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -449,7 +449,7 @@ export default function HomePage() {
                 <ArrowRight className="w-4 h-4" strokeWidth={2} />
               </Link>
             </div>
-          </motion.div>
+          </motion.div> */}
         </div>
       </section>
     </div>

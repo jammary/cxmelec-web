@@ -75,7 +75,7 @@ export default function ApplicationsPage() {
             className="text-center max-w-5xl mx-auto px-8"
           >
             {/* Glass badge */}
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.2 }}
@@ -83,7 +83,7 @@ export default function ApplicationsPage() {
             >
               <Sparkles className="w-4 h-4 text-[#3d3c39]" strokeWidth={2} />
               <span>应用领域</span>
-            </motion.div>
+            </motion.div> */}
 
             <motion.h1
               initial={{ opacity: 0, y: 20 }}

@@ -87,8 +87,8 @@ export const pageMetadata = {
     description: 'NovaCore芯片设计服务广泛应用于消费电子、汽车电子、工业控制、通信设备等多个领域。',
     keywords: ['应用领域', '消费电子', '汽车电子', '工业控制', '5G通信'],
   },
-  tech: {
-    title: '技术资源',
+  asic: {
+    title: 'ASIC设计',
     description: '提供全面的技术文档、培训视频、白皮书和工具下载，助力您的芯片设计项目。',
     keywords: ['技术文档', '培训视频', '白皮书', '设计工具'],
   },

@@ -18,29 +18,29 @@ export default function TechPage() {
               transition={{ duration: 0.8 }}
               className="px-8"
             >
-              <motion.div
+              {/* <motion.div
                 initial={{ opacity: 0, scale: 0.9 }}
                 animate={{ opacity: 1, scale: 1 }}
                 transition={{ delay: 0.2 }}
                 className="inline-flex items-center gap-2 px-6 py-2.5 mb-8 bg-white/70 backdrop-blur-2xl text-[#2c2b29] rounded-full text-sm font-semibold shadow-lg border border-white/40"
               >
                 <Sparkles className="w-4 h-4 text-[#3d3c39]" strokeWidth={2} />
-                <span>技术资源</span>
-              </motion.div>
+                <span>ASIC设计</span>
+              </motion.div> */}
 
               <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-[1.1] tracking-tight text-[#1a1918]">
-                技术资源中心
+                ASIC设计
               </h1>
 
               <p className="text-xl md:text-2xl text-[#3d3c39] mb-6 font-medium leading-relaxed">
-                提供全面的技术文档和资源支持
+               ASIC 芯片设计与交付专家
               </p>
 
               <p className="text-lg text-[#5a5856] mb-8 leading-relaxed">
-                详细的设计规范、流程指南和最佳实践文档，助力您的项目成功
+                  ASIC设计服务业发轫于90年代的代工潮，并随半导体产业链的细分进入了高速增长期。步入21世纪，行业初现百家争鸣之势，但摩尔定律的持续演进加速了洗牌进程。历经大浪淘沙，当下的市场格局已向头部及特色化转型：幸存者或凭借深厚的IP储备构筑护城河，或紧贴代工厂生态锁定产能，或深耕大客户定制化需求。唯有具备独特竞争优势的企业，方能在今日的芯片战场立足
               </p>
 
-              <div className="flex flex-col sm:flex-row gap-4">
+              {/* <div className="flex flex-col sm:flex-row gap-4">
                 <Link
                   href="/zh/contact"
                   className="inline-flex items-center gap-2 px-8 py-4 bg-[#1a1918] text-white rounded-full font-semibold hover:bg-[#2c2b29] transition-all hover:shadow-xl hover:scale-[1.02] group"
@@ -48,7 +48,7 @@ export default function TechPage() {
                   获取资源
                   <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" strokeWidth={2} />
                 </Link>
-              </div>
+              </div> */}
             </motion.div>
 
             {/* Right - Image */}

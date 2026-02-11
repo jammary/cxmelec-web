@@ -77,8 +77,8 @@ export function Header() {
       ]
     },
     { name: t('nav.applications'), href: '/zh/applications' },
-    { name: t('nav.tech'), href: '/zh/tech' },
-    { name: t('nav.quality'), href: '/zh/quality' },
+    { name: t('nav.asic'), href: '/zh/asic' },
+    // { name: t('nav.quality'), href: '/zh/quality' },
     { name: t('nav.development'), href: '/zh/development' },
     {
       name: t('nav.about'),
@@ -99,8 +99,10 @@ export function Header() {
         className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-white/20 shadow-sm"
         onMouseLeave={() => setActiveDropdown(null)}
       >
+        
         <nav className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12">
           <div className="flex items-center justify-between h-14 sm:h-16 lg:h-18">
+            <meta name="baidu-site-verification" content="codeva-TrwF4oQC3F" />
             {/* Logo */}
             <Link 
               href="/zh" 

@@ -1,9 +1,9 @@
 {
   "nav": {
-    "home": "首页",
+    "home": "关于晨芯微",
     "products": "产品中心",
     "applications": "应用领域",
-    "tech": "技术资源",
+    "asic": "ASIC设计",
     "quality": "质量与可靠性",
     "development": "可持续发展",
     "about": "关于我们",
@@ -177,7 +177,7 @@
     "contact": "联系我们",
     "faq": "常见问题",
     "applications": "应用领域",
-    "tech": "技术资源",
+    "asic": "ASIC设计",
     "development": "可持续发展",
     "about": "关于我们",
     "downloadCenter": "热门资料下载",

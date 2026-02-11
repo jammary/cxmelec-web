@@ -3,8 +3,8 @@
     "home": "Home",
     "products": "Products",
     "applications": "Applications",
-    "tech": "Tech Resources",
-    "quality": "Quality & Reliability",
+    "asic": "ASIC DESIGN",
+    "news": "Company news",
     "development": "Development",
     "about": "About Us",
     "contact": "Contact",
@@ -67,8 +67,8 @@
       "integrity": "Integrity",
       "courage": "Courage"
     },
-    "quality": {
-      "title": "Quality & Reliability",
+    "news": {
+      "title": "company news",
       "description": "The company has strict standards and requirements in quality management, has passed ISO26262:2018 automotive functional safety highest level ASIL D system certification, and has obtained ISO 9001, ISO 14001, ISO 45001 and other system certifications and international certifications, while actively promoting industrial integration, expanding strategic layout, and reaching strategic partnerships with multiple leading global wafer fabs and packaging and testing factories, jointly promoting technological innovation in the semiconductor field through strengthening supply chain management."
     }
   },
@@ -171,8 +171,8 @@
     "contactUs": "Contact Us",
     "products": "Products",
     "applications": "Applications",
-    "tech": "Tech Resources",
-    "quality": "Quality",
+    "asic": "ASIC DESIGN",
+    "news": "Company news",
     "development": "Development",
     "about": "About",
     "downloadCenter": "Download Center",
