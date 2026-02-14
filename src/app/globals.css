@@ -148,6 +148,11 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Oura Ring-inspired radial gradients */
+.bg-gradient-radial {
+  background-image: radial-gradient(var(--tw-gradient-stops));
+}
+
 /* Oura Ring-inspired animations */
 @keyframes float {
   0%, 100% {
@@ -180,3 +185,10 @@ html {
 .animate-float-delayed {
   animation: float-delayed 25s ease-in-out infinite;
 }
+
+/* Glass morphism effect for Oura style */
+.glass {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.5);}

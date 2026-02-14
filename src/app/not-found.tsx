@@ -1,4 +1,4 @@
-import { notFound } from 'next/navigation';
+import Link from 'next/link';
 
 export default function NotFound() {
   return (
@@ -11,12 +11,12 @@ export default function NotFound() {
         <p className="text-gray-600 mb-8">
           抱歉，您访问的页面不存在
         </p>
-        <a
+        <Link
           href="/zh"
           className="btn-primary inline-block"
         >
           返回首页
-        </a>
+        </Link>
       </div>
     </div>
   );

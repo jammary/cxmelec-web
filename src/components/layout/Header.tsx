@@ -94,26 +94,26 @@ export function Header() {
 
   return (
     <>
-      {/* 头部导航栏 - 毛玻璃效果 */}
+      {/* 头部导航栏 - Modern Glass Effect */}
       <header 
-        className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-xl border-b border-white/20 shadow-sm"
+        className="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-2xl border-b border-white/60 transition-all duration-300 shadow-sm"
         onMouseLeave={() => setActiveDropdown(null)}
       >
-        
         <nav className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12">
-          <div className="flex items-center justify-between h-14 sm:h-16 lg:h-18">
+          <div className="flex items-center justify-between h-16 lg:h-20">
             <meta name="baidu-site-verification" content="codeva-TrwF4oQC3F" />
+            
             {/* Logo */}
             <Link 
               href="/zh" 
-              className="text-xl sm:text-2xl lg:text-2xl xl:text-3xl font-bold tracking-tight text-slate-900 transition-none"
+              className="text-xl lg:text-2xl xl:text-3xl font-light tracking-tight text-[#0c0a09] transition-none"
               onClick={closeDropdown}
             >
               NovaCore
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center space-x-6 xl:space-x-10">
+            <div className="hidden lg:flex items-center space-x-8 xl:space-x-10">
               {navigation.map((item) => {
                 const isHomePage = item.href === '/zh';
                 const isActive = isHomePage 
@@ -125,25 +125,25 @@ export function Header() {
                   <div
                     key={item.name}
                     className="relative group py-1"
-                    onMouseEnter={() => item.submenu && setActiveDropdown(item.name)}
+                    onMouseEnter={() => item.submenu && item.submenu.length > 0 && setActiveDropdown(item.name)}
                   >
                     <Link
                       href={item.href}
-                      className={`text-sm lg:text-[15px] xl:text-base transition-colors ${
+                      className={`text-[15px] xl:text-base transition-colors font-semibold ${
                         isActive || isHovered
-                          ? 'text-slate-900 font-semibold' 
-                          : 'text-slate-600 hover:text-slate-900 font-medium'
+                          ? 'text-[#0369a1]' 
+                          : 'text-[#57534e] hover:text-[#0369a1]'
                       }`}
                       onClick={closeDropdown}
                     >
                       {item.name}
                     </Link>
-                    {/* 下划线 - 从中间向两边展开 */}
+                    {/* 下划线效果 */}
                     <span 
-                      className={`absolute -bottom-1 left-1/2 -translate-x-1/2 w-full h-[3px] transition-all duration-300 origin-center ${
+                      className={`absolute -bottom-1 left-1/2 -translate-x-1/2 w-full h-[2px] bg-gradient-to-r from-[#0ea5e9] to-[#0369a1] transition-all duration-300 origin-center ${
                         isActive || isHovered
-                          ? 'scale-x-100 bg-[#e4e4e7]' 
-                          : 'scale-x-0 bg-[#e4e4e7] group-hover:scale-x-100'
+                          ? 'scale-x-100' 
+                          : 'scale-x-0 group-hover:scale-x-100'
                       }`}
                     />
                   </div>
@@ -152,32 +152,32 @@ export function Header() {
             </div>
 
             {/* Right Icons */}
-            <div className="hidden lg:flex items-center space-x-4 xl:space-x-6">
-              <button className="flex items-center gap-1.5 lg:gap-2 text-slate-600 hover:text-blue-600 transition-colors">
-                <Globe className="w-4 h-4 lg:w-5 lg:h-5" />
-                <span className="text-sm lg:text-[15px] font-medium">中文</span>
+            <div className="hidden lg:flex items-center space-x-6">
+              <button className="flex items-center gap-2 px-5 py-2.5 bg-gradient-to-r from-[#0ea5e9]/10 to-[#0369a1]/10 rounded-full border border-[#0ea5e9]/30 text-[#0369a1] hover:bg-gradient-to-r hover:from-[#0ea5e9]/20 hover:to-[#0369a1]/20 transition-all font-semibold">
+                <Globe className="w-4 h-4" strokeWidth={2} />
+                <span className="text-sm">中文</span>
               </button>
             </div>
 
             {/* Mobile Menu Button */}
             <button
-              className="lg:hidden p-1.5 sm:p-2 text-gray-900"
+              className="lg:hidden p-2 text-[#0c0a09]"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             >
-              {mobileMenuOpen ? <X className="w-5 h-5 sm:w-6 sm:h-6" /> : <Menu className="w-5 h-5 sm:w-6 sm:h-6" />}
+              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
           </div>
         </nav>
 
-        {/* Oura风格全宽下拉菜单 - 毛玻璃效果 */}
+        {/* Dropdown Menu - 毛玻璃效果 */}
         <AnimatePresence>
           {activeDropdown && (
             <motion.div
-              initial={{ opacity: 0, y: -8 }}
+              initial={{ opacity: 0, y: -10 }}
               animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -8 }}
-              transition={{ duration: 0.25, ease: 'easeOut' }}
-              className="absolute top-16 left-0 w-full bg-white border-t border-gray-200 shadow-lg overflow-hidden z-50"
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
+              className="absolute top-full left-0 w-full bg-white/90 backdrop-blur-2xl border-t border-white/60 shadow-lg overflow-hidden z-50"
               onMouseLeave={closeDropdown}
             >
               <motion.div
@@ -185,10 +185,10 @@ export function Header() {
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
                 transition={{ duration: 0.2, delay: 0.05 }}
-                className="max-w-[1400px] mx-auto px-4 sm:px-6 md:px-8 lg:px-12 py-6 lg:py-8"
+                className="max-w-[1400px] mx-auto px-8 lg:px-12 py-8"
               >
                 {navigation.map((item) => {
-                  if (item.submenu && activeDropdown === item.name) {
+                  if (item.submenu && item.submenu.length > 0 && activeDropdown === item.name) {
                     return (
                       <div key={item.name} className="flex justify-center gap-20">
                         <div>
@@ -199,13 +199,13 @@ export function Header() {
                                 <li key={subItem.name}>
                                   <Link
                                     href={subItem.href}
-                                    className="flex items-center gap-3 lg:gap-4 text-slate-900 hover:text-blue-600 transition-colors group"
+                                    className="flex items-center gap-4 text-[#0c0a09] hover:text-[#0369a1] transition-colors group"
                                     onClick={closeDropdown}
                                   >
-                                    <span className="text-slate-500 group-hover:text-blue-600 transition-colors">
+                                    <span className="text-[#57534e] group-hover:text-[#0369a1] transition-colors">
                                       <IconComponent />
                                     </span>
-                                    <span className="text-sm lg:text-[15px] xl:text-base font-semibold">{subItem.name}</span>
+                                    <span className="text-base font-semibold">{subItem.name}</span>
                                   </Link>
                                 </li>
                               );
@@ -235,33 +235,33 @@ export function Header() {
           >
             <div className="flex flex-col h-full">
               {/* Mobile Header */}
-              <div className="flex items-center justify-between h-14 sm:h-16 px-4 sm:px-8 border-b border-white/20">
-                <Link href="/zh" className="text-lg sm:text-xl font-bold text-gray-900" onClick={() => setMobileMenuOpen(false)}>
+              <div className="flex items-center justify-between h-16 px-6 border-b border-[#0369a1]/20">
+                <Link href="/zh" className="text-xl font-light text-[#0c0a09]" onClick={() => setMobileMenuOpen(false)}>
                   NovaCore
                 </Link>
-                <button onClick={() => setMobileMenuOpen(false)} className="p-1.5 sm:p-2">
-                  <X className="w-5 h-5 sm:w-6 sm:h-6 text-gray-900" />
+                <button onClick={() => setMobileMenuOpen(false)} className="p-2">
+                  <X className="w-6 h-6 text-[#0c0a09]" />
                 </button>
               </div>
 
               {/* Mobile Menu Items */}
-              <div className="flex-1 overflow-y-auto px-4 sm:px-8 py-4 sm:py-6 space-y-4 sm:space-y-6">
+              <div className="flex-1 overflow-y-auto px-6 py-8 space-y-6">
                 {navigation.map((item) => (
                   <div key={item.name}>
                     <Link
                       href={item.href}
-                      className="block text-base sm:text-lg font-semibold text-gray-900 mb-2 sm:mb-3"
+                      className="block text-lg font-semibold text-[#0c0a09] mb-3"
                       onClick={() => setMobileMenuOpen(false)}
                     >
                       {item.name}
                     </Link>
-                    {item.submenu && (
-                      <div className="pl-3 sm:pl-4 space-y-1.5 sm:space-y-2">
+                    {item.submenu && item.submenu.length > 0 && (
+                      <div className="pl-4 space-y-2">
                         {item.submenu.map((subItem) => (
                           <Link
                             key={subItem.href}
                             href={subItem.href}
-                            className="block text-sm sm:text-base text-gray-600 hover:text-gray-900"
+                            className="block text-base text-[#57534e] hover:text-[#0369a1]"
                             onClick={() => setMobileMenuOpen(false)}
                           >
                             {subItem.name}
