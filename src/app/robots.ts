@@ -9,6 +9,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ['/api/', '/admin/', '/_next/'],
       },
     ],
-    sitemap: 'https://novacore.com/sitemap.xml',
+    sitemap: 'https://www.cxmelec.com/sitemap.xml',
   };
 }

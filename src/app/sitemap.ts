@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://novacore.com';
+  const baseUrl = 'https://www.cxmelec.com';
   
   // 所有页面路由
   const routes = [
